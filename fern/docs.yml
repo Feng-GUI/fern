@@ -1,3 +1,5 @@
 instances:
   - url: rafaelmizrahi-5245673.docs.buildwithfern.com
     custom-domain: api.feng-gui.com
+settings:
+  dark-mode-code: false
