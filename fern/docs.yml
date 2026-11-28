@@ -1,12 +1,3 @@
 instances:
   - url: rafaelmizrahi-5245673.docs.buildwithfern.com
     custom-domain: api.feng-gui.com
-    
-title: API Documentation
-
-navigation:
-  - section: Introduction
-    contents:
-      - page: Welcome
-        path: pages/welcome.mdx
-  - api: API Reference
